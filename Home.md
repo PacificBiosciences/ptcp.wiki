@@ -8,7 +8,7 @@ The PacBio PureTarget Carrier Pipeline is a WDL-based workflow designed to genot
 
 Current version: **3.1.1** (released 2025-09-17).
 
-For a complete changelog, see the [changelog](CHANGELOG.md) or the git history.
+For a complete changelog, see the [changelog](https://github.com/PacificBiosciences/ptcp/blob/main/CHANGELOG.md) or the git history.
 
 ## Support
 
