@@ -28,7 +28,7 @@ If you have questions or issues running PTCP on your local system, you can conta
 
 ## 1. Workflow overview
 
-| <img src="docs/figures/ptcp_workflow.png" width="800" alt="PureTarget Carrier Pipeline workflow"> |
+| <h1 align="center"><img width="800px" src="https://raw.githubusercontent.com/PacificBiosciences/ptcp/main/docs/figures/ptcp_workflow.png" alt="PureTarget Carrier Pipeline workflow"/></h1> |
 | :---: |
 | **PTCP workflow overview**: The pipeline processes genomic data through modules running in parallel per sample, followed by aggregate quality control and correction steps. |
 
