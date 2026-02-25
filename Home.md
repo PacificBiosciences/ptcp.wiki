@@ -46,11 +46,11 @@ PTCP is available to run locally on a high-performance computing (HPC) system or
 
 ### 2.1 PTCP on HPC
 
-Running PTCP on an HPC system is possible with some configuration. For instructions on setting up the pipeline on your HPC system, please see the [PTCP on HPC page](docs/PTCP_on_HPC.md).
+Running PTCP on an HPC system is possible with some configuration. For instructions on setting up the pipeline on your HPC system, please see the [PTCP on HPC page](1.-PTCP-on-HPC).
 
 ### 2.2 PTCP on DNAnexus
 
-PTCP has been integrated into the DNAnexus platform. For instructions on getting set up there and running the pipeline, please see the [PTCP DNAnexus page](docs/PTCP_on_DNAnexus.md).
+PTCP has been integrated into the DNAnexus platform. For instructions on getting set up there and running the pipeline, please see the [PTCP DNAnexus page](2.-PTCP-on-DNAnexus).
 
 ## 3. Inputs and configuration
 
@@ -65,11 +65,11 @@ PTCP requires six primary input types, all specified in a JSON file:
 
 In practice, only the sequencing data and sample sheet typically change between runs. The other inputs (3–6) are typically set up once when installing the pipeline and remain the same for future runs.
 
-Details on each of these input types and how to generate them can be found on the [Input Files page](docs/Input_files.md).
+Details on each of these input types and how to generate them can be found on the [Input Files page](3.-Input-files).
 
 ## 4. Workflow outputs
 
-PTCP generates many output files per sample in the selected output folder. More details on the output files and their formats can be found on the [Output Files page](docs/Output_files.md).
+PTCP generates many output files per sample in the selected output folder. More details on the output files and their formats can be found on the [Output Files page](4.-Output-files).
 
 ## 5. DISCLAIMER
 
