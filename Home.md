@@ -1,4 +1,4 @@
-<h1 align="center"><img width="300px" src="docs/figures/logo_ptcp.svg" alt="PacBio PureTarget Carrier Pipeline"/></h1>
+<h1 align="center"><img width="300px" src="https://raw.githubusercontent.com/PacificBiosciences/ptcp/main/docs/figures/logo_ptcp.svg" alt="PacBio PureTarget Carrier Pipeline"/></h1>
 
 <h1 align="center">PacBio PureTarget Carrier Pipeline</h1>
 
