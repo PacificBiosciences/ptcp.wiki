@@ -8,11 +8,11 @@ The PacBio PureTarget Carrier Pipeline is a WDL-based workflow designed to genot
 
 Current version: **3.2.1** (released 2026-02-25).
 
-For a complete changelog, see the [changelog](CHANGELOG.md) or the git history.
+For a complete changelog, see the [changelog](https://github.com/PacificBiosciences/ptcp/blob/main/CHANGELOG.md) or the git history.
 
 ## Support
 
-For frequently asked questions, please refer to the [FAQ section](docs/FAQ.md). For questions about running PTCP on DNAnexus, please see the [PTCP on DNAnexus page](docs/PTCP_on_DNAnexus.md).
+For frequently asked questions, please refer to the [FAQ section](5.-FAQ). For questions about running PTCP on DNAnexus, please see the [PTCP DNAnexus page](2.-PTCP-on-DNAnexus).
 
 If you have questions or issues running PTCP on your local system, you can contact PacBio support at [support@pacb.com](mailto:support@pacb.com?subject=PureTarget%20Carrier%20Pipeline). Please ensure **PureTarget Carrier Pipeline** is in the subject line.
 
