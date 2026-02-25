@@ -1,18 +1,18 @@
-<h1 align="center"><img width="300px" src="https://raw.githubusercontent.com/PacificBiosciences/ptcp/main/docs/figures/logo_ptcp.svg" alt="PacBio PureTarget Carrier Pipeline"/></h1>
+<h1 align="center"><img width="300px" src="docs/figures/logo_ptcp.svg" alt="PacBio PureTarget Carrier Pipeline"/></h1>
 
 <h1 align="center">PacBio PureTarget Carrier Pipeline</h1>
 
-The PacBio PureTarget Carrier Pipeline is a WDL-based workflow designed to genotype tandem repeat regions and homologous genes with segmental duplications using PacBio PureTarget data. It orchestrates several established PacBio tools in a containerized environment to deliver reproducible, per-sample and multi-sample results.
+The PacBio PureTarget Carrier Pipeline is a WDL-based workflow designed to genotype tandem repeat regions and homologous genes using PacBio PureTarget data. It orchestrates several established PacBio tools in a containerized environment to deliver reproducible, per-sample and multi-sample results.
 
 ## Version information
 
-Current version: **3.1.1** (released 2025-09-17).
+Current version: **3.2.1** (released 2026-02-25).
 
-For a complete changelog, see the [changelog](https://github.com/PacificBiosciences/ptcp/blob/main/CHANGELOG.md) or the git history.
+For a complete changelog, see the [changelog](CHANGELOG.md) or the git history.
 
 ## Support
 
-For frequently asked questions, please see the [FAQ section](5.-FAQ).
+For frequently asked questions, please refer to the [FAQ section](docs/FAQ.md). For questions about running PTCP on DNAnexus, please see the [PTCP on DNAnexus page](docs/PTCP_on_DNAnexus.md).
 
 If you have questions or issues running PTCP on your local system, you can contact PacBio support at [support@pacb.com](mailto:support@pacb.com?subject=PureTarget%20Carrier%20Pipeline). Please ensure **PureTarget Carrier Pipeline** is in the subject line.
 
@@ -28,7 +28,9 @@ If you have questions or issues running PTCP on your local system, you can conta
 
 ## 1. Workflow overview
 
-<h1 align="center"><img width="800px" src="https://raw.githubusercontent.com/PacificBiosciences/ptcp/main/docs/figures/ptcp_workflow.png" alt="PureTarget Carrier Pipeline workflow"/></h1>
+| <img src="docs/figures/ptcp_workflow.png" width="800" alt="PureTarget Carrier Pipeline workflow"> |
+| :---: |
+| **PTCP workflow overview**: The pipeline processes genomic data through modules running in parallel per sample, followed by aggregate quality control and correction steps. |
 
 Upon invocation, PTCP processes each sample independently:
 
@@ -44,11 +46,11 @@ PTCP is available to run locally on a high-performance computing (HPC) system or
 
 ### 2.1 PTCP on HPC
 
-Running PTCP on an HPC system is possible with some configuration. For instructions on setting up the pipeline on your HPC system, please see the [PTCP on HPC page](1.-PTCP-on-HPC).
+Running PTCP on an HPC system is possible with some configuration. For instructions on setting up the pipeline on your HPC system, please see the [PTCP on HPC page](docs/PTCP_on_HPC.md).
 
 ### 2.2 PTCP on DNAnexus
 
-PTCP has been integrated into the DNAnexus platform. For instructions on getting set up there and running the pipeline, please see the [PTCP DNAnexus page](2.-PTCP-on-DNAnexus).
+PTCP has been integrated into the DNAnexus platform. For instructions on getting set up there and running the pipeline, please see the [PTCP DNAnexus page](docs/PTCP_on_DNAnexus.md).
 
 ## 3. Inputs and configuration
 
@@ -59,15 +61,15 @@ PTCP requires six primary input types, all specified in a JSON file:
 3. Reference genome (`.fa` and `.fai`)
 4. Regions and annotations (`.bed` and `.vcf`)
 5. Configuration file (`.yaml`)
-6. An image of PTCP dependencies (a local `.sif` or Docker image)
+6. PTCP dependencies image (a local `.sif` or Docker image)
 
 In practice, only the sequencing data and sample sheet typically change between runs. The other inputs (3–6) are typically set up once when installing the pipeline and remain the same for future runs.
 
-Details on each of these input types and how to generate them can be found on the [Input Files page](3.-Input-files).
+Details on each of these input types and how to generate them can be found on the [Input Files page](docs/Input_files.md).
 
 ## 4. Workflow outputs
 
-PTCP generates many output files per sample in the selected output folder. More details on the output files and their formats can be found on the [Output Files page](4.-Output-files).
+PTCP generates many output files per sample in the selected output folder. More details on the output files and their formats can be found on the [Output Files page](docs/Output_files.md).
 
 ## 5. DISCLAIMER
 
